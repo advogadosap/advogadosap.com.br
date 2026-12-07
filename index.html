@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
-<head><!-- Google Tag Manager -->
+<head>
+<!-- Google Tag Manager -->
 <script>
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({
 'gtm.start':new Date().getTime(),event:'gtm.js'
@@ -12,76 +13,331 @@ f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-N9W6V8LG');
 </script>
 <!-- End Google Tag Manager -->
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Advocacia Trabalhista | Souza & Souza Advogados</title>
-  <meta name="description" content="Atuação em Direito do Trabalho. Orientação jurídica para trabalhadores em questões como rescisão, verbas trabalhistas, FGTS, horas extras e vínculo de emprego.">
-  <style>
-    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#20242a;line-height:1.55;background:#fff}
-    .wrap{max-width:1080px;margin:auto;padding:0 22px}
-    header{border-bottom:1px solid #e8e8e8;background:#fff}
-    header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
-    .brand{font-weight:700;font-size:20px}.brand small{display:block;font-size:12px;font-weight:400;color:#666}
-    .hero{padding:72px 0;background:#f5f6f7}
-    .hero h1{font-size:44px;line-height:1.1;margin:0 0 18px;max-width:760px}
-    .hero p{font-size:19px;max-width:720px;margin:0 0 28px;color:#4d535a}
-    .btn{display:inline-block;padding:15px 22px;border-radius:6px;background:#1f5b43;color:white;text-decoration:none;font-weight:700}
-    section{padding:56px 0}.muted{background:#fafafa}
-    h2{font-size:30px;margin:0 0 24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .card{border:1px solid #e2e4e7;border-radius:8px;padding:22px;background:white}
-    .card h3{margin-top:0;font-size:18px}.card p{margin-bottom:0;color:#555}
-    .contact{text-align:center}.contact p{max-width:700px;margin:0 auto 25px}
-    footer{border-top:1px solid #e8e8e8;padding:30px 0;color:#666;font-size:13px}
-    @media(max-width:760px){.hero{padding:48px 0}.hero h1{font-size:34px}.grid{grid-template-columns:1fr}header .wrap{align-items:flex-start;gap:15px}}
-  </style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advogado Trabalhista | Souza & Souza Advogados</title>
+<meta name="description" content="Advocacia trabalhista em Além Paraíba, Carmo e região. Orientação jurídica sobre demissão, rescisão, FGTS, horas extras e trabalho sem carteira assinada.">
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+color:#252525;
+background:#fff;
+line-height:1.6
+}
+.wrap{
+max-width:1160px;
+margin:auto;
+padding:0 24px
+}
+header{
+background:#171717;
+color:#fff;
+border-bottom:3px solid #b69a65
+}
+header .wrap{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+padding-top:20px;
+padding-bottom:20px
+}
+.brand{
+font-size:23px;
+font-weight:bold
+}
+.brand small{
+display:block;
+font-size:13px;
+font-weight:normal;
+color:#d7c39d
+}
+.hero{
+background:#202020;
+color:#fff;
+padding:55px 0
+}
+.hero-grid{
+display:grid;
+grid-template-columns:1.15fr 1fr;
+align-items:center;
+gap:45px
+}
+.hero h1{
+font-size:46px;
+line-height:1.15;
+margin:12px 0 22px
+}
+.hero p{
+font-size:19px;
+color:#e1e1e1;
+margin-bottom:28px
+}
+.eyebrow{
+color:#d7c39d;
+font-size:14px;
+letter-spacing:2px;
+font-weight:bold
+}
+.team-photo{
+width:100%;
+max-height:520px;
+object-fit:contain;
+display:block;
+border-radius:10px
+}
+.btn{
+display:inline-block;
+padding:15px 23px;
+background:#176345;
+color:white;
+text-decoration:none;
+font-weight:bold;
+border-radius:6px
+}
+.btn:hover{background:#104b34}
+section{padding:55px 0}
+h2{
+font-size:30px;
+line-height:1.3;
+margin:0 0 25px
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px
+}
+.card{
+border:1px solid #e3ded5;
+border-top:3px solid #b69a65;
+border-radius:8px;
+padding:24px;
+background:#fff
+}
+.card h3{
+margin:0 0 12px;
+font-size:19px
+}
+.card p{
+margin:0;
+color:#555
+}
+.muted{background:#f5f3ef}
+.center{text-align:center}
+.center p{
+max-width:760px;
+margin:0 auto 25px
+}
+.lawyers{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+max-width:800px;
+margin:25px auto
+}
+.lawyer{
+background:#fff;
+border:1px solid #e3ded5;
+border-radius:8px;
+padding:22px
+}
+.lawyer strong{
+display:block;
+font-size:19px
+}
+.contact{
+background:#202020;
+color:white;
+text-align:center
+}
+.contact p{
+max-width:720px;
+margin:0 auto 25px;
+color:#ddd
+}
+footer{
+background:#141414;
+color:#ccc;
+padding:28px 0;
+font-size:13px;
+text-align:center
+}
+footer p{margin:6px 0}
+@media(max-width:760px){
+header .wrap{
+flex-direction:column;
+text-align:center;
+gap:12px
+}
+.brand{font-size:21px}
+.hero{padding:35px 0}
+.hero-grid{
+grid-template-columns:1fr;
+gap:28px
+}
+.hero h1{font-size:34px}
+.hero p{font-size:17px}
+.hero .btn{width:100%;text-align:center}
+.team-photo{max-height:380px}
+.grid,.lawyers{
+grid-template-columns:1fr
+}
+section{padding:38px 0}
+h2{font-size:26px}
+}
+</style>
 </head>
-<body><!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PFMX8CNT"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N9W6V8LG"
+height="0" width="0"
+style="display:none;visibility:hidden"></iframe>
+</noscript>
 <!-- End Google Tag Manager (noscript) -->
+
 <header>
-  <div class="wrap">
-    <div class="brand">Souza &amp; Souza Advogados<small>Advocacia Trabalhista</small></div>
-    <a class="btn" href="https://wa.me/5532999063554?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20trabalhista.">Falar pelo WhatsApp</a>
-  </div>
+<div class="wrap">
+<div class="brand">
+Souza &amp; Souza Advogados
+<small>Advocacia Trabalhista</small>
+</div>
+
+<a class="btn" href="https://wa.me/5532999063554?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20trabalhista.">
+Falar pelo WhatsApp
+</a>
+</div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="wrap">
-      <h1>Advocacia Trabalhista</h1>
-      <p>Orientação jurídica e atuação em questões relacionadas às relações de trabalho, com análise individual do caso e atendimento direto.</p>
-      <a class="btn" href="https://wa.me/5532999063554?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20trabalhista.">Solicitar atendimento</a>
-    </div>
-  </section>
 
-  <section>
-    <div class="wrap">
-      <h2>Questões trabalhistas</h2>
-      <div class="grid">
-        <div class="card"><h3>Rescisão e verbas trabalhistas</h3><p>Análise de rescisão contratual, salários, férias, 13º salário e demais parcelas decorrentes do contrato de trabalho.</p></div>
-        <div class="card"><h3>Horas extras</h3><p>Orientação sobre jornada de trabalho, horas extras, intervalos e adicional noturno.</p></div>
-        <div class="card"><h3>FGTS e registro</h3><p>Análise de ausência de registro em carteira, depósitos de FGTS e reconhecimento de vínculo de emprego.</p></div>
-        <div class="card"><h3>Demissão</h3><p>Avaliação das circunstâncias da dispensa, inclusive justa causa e direitos decorrentes do término do contrato.</p></div>
-        <div class="card"><h3>Adicionais</h3><p>Orientação sobre adicionais de insalubridade, periculosidade e outras parcelas relacionadas às condições de trabalho.</p></div>
-        <div class="card"><h3>Outras questões</h3><p>Cada situação é analisada individualmente para identificação dos direitos e das providências juridicamente adequadas.</p></div>
-      </div>
-    </div>
-  </section>
+<section class="hero">
+<div class="wrap hero-grid">
 
-  <section class="muted contact">
-    <div class="wrap">
-      <h2>Precisa de orientação trabalhista?</h2>
-      <p>Entre em contato para apresentar sua situação. O atendimento começa com a compreensão dos fatos e dos documentos disponíveis.</p>
-      <a class="btn" href="https://wa.me/5532999063554?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20trabalhista.">Conversar pelo WhatsApp</a>
-    </div>
-  </section>
+<div>
+<div class="eyebrow">DIREITO DO TRABALHO</div>
+
+<h1>Advocacia Trabalhista</h1>
+
+<p>Orientação jurídica em questões relacionadas à demissão, rescisão contratual, horas extras, FGTS e trabalho sem carteira assinada.</p>
+
+<p>Atendimento em Além Paraíba, Carmo, Sapucaia e região, com análise individual de cada situação.</p>
+
+<a class="btn" href="https://wa.me/5532999063554?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20trabalhista.">
+Solicitar atendimento
+</a>
+</div>
+
+<div>
+<img class="team-photo" src="image.png" alt="Equipe Souza e Souza Advogados">
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="wrap">
+
+<h2>Áreas de atuação trabalhista</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Rescisão Trabalhista</h3>
+<p>Análise de verbas rescisórias, salários, férias, décimo terceiro e demais direitos decorrentes do contrato de trabalho.</p>
+</div>
+
+<div class="card">
+<h3>Trabalho Sem Carteira Assinada</h3>
+<p>Orientação sobre reconhecimento de vínculo empregatício e ausência de registro profissional.</p>
+</div>
+
+<div class="card">
+<h3>Horas Extras</h3>
+<p>Análise da jornada de trabalho, horas extras, intervalos e adicional noturno.</p>
+</div>
+
+<div class="card">
+<h3>FGTS Não Depositado</h3>
+<p>Orientação jurídica sobre depósitos do FGTS e obrigações decorrentes da relação de emprego.</p>
+</div>
+
+<div class="card">
+<h3>Demissão e Justa Causa</h3>
+<p>Análise das circunstâncias da dispensa e dos direitos relacionados ao término do contrato.</p>
+</div>
+
+<div class="card">
+<h3>Insalubridade e Periculosidade</h3>
+<p>Orientação sobre adicionais relacionados às condições e ao ambiente de trabalho.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="muted center">
+<div class="wrap">
+
+<h2>Conheça nosso escritório</h2>
+
+<p>Souza &amp; Souza Advogados atua na orientação jurídica e na defesa dos direitos de seus clientes, com responsabilidade, ética, sigilo profissional e atendimento individualizado.</p>
+
+<div class="lawyers">
+
+<div class="lawyer">
+<strong>Gilcimar Pereira de Souza</strong>
+Advogado<br>
+OAB/MG 153.160
+</div>
+
+<div class="lawyer">
+<strong>Renato de Paula Souza</strong>
+Advogado<br>
+OAB/MG 201.616
+</div>
+
+</div>
+
+<p>Atendimento em Além Paraíba, Carmo, Sapucaia, Cataguases e região.</p>
+
+</div>
+</section>
+
+<section class="contact">
+<div class="wrap">
+
+<h2>Orientação Jurídica Trabalhista</h2>
+
+<p>O atendimento começa pela compreensão dos fatos e pela análise dos documentos e das particularidades de cada caso.</p>
+
+<a class="btn" href="https://wa.me/5532999063554?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20trabalhista.">
+Conversar pelo WhatsApp
+</a>
+
+<p style="margin-top:25px">
+Segunda a sexta-feira<br>
+09h às 12h e 13h30 às 17h
+</p>
+
+</div>
+</section>
+
 </main>
 
 <footer>
-  <div class="wrap">
-    Souza &amp; Souza Advogados · Conteúdo informativo. A análise jurídica depende das particularidades de cada caso.
-  </div>
+<div class="wrap">
+<p>Souza &amp; Souza Advogados</p>
+<p>OAB/MG 153.160 | OAB/MG 201.616</p>
+<p>Conteúdo informativo. A análise jurídica depende das particularidades de cada caso.</p>
+</div>
 </footer>
+
 </body>
 </html>
